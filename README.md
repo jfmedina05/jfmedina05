@@ -1,14 +1,11 @@
-
 <h1 align="center">Jaiden Medina</h1>
+
+<h2 align="center">Building Technology That Improves People's Lives.</h2>
 
 <p align="center">
   B.S. in Computer Engineering | Indiana University Bloomington | 2027 <br>
   Accelerated M.S. in Intelligent Systems Engineering | Indiana University | 2028 <br>
   Minors in Mathematics and Intelligent Systems Engineering
-</p>
-
-<p align="center">
-  <i>Building technology that improves people's lives.</i>
 </p>
 
 <p align="center">
